@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Adhyyan Verma ✦</h1>
-<h3 align="center">Frontend & UI Enthusiast | Building Clean, Modern Web Experiences</h3>
+<h3 align="center">Frontend & UI Enthusiast | Building Clean, Modern Web Experiences.</h3>
 
 <p align="center">
   <img src="assets/typing-header.svg" alt="Frontend Developer | Backend Developer | UI Enthusiast | Clean Code Lover" />
